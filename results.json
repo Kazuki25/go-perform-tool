@@ -1,0 +1,22 @@
+{
+  "total_requests": 806,
+  "success_requests": 801,
+  "failed_requests": 5,
+  "average_response_time": 377068453,
+  "min_response_time": 62519012,
+  "max_response_time": 3715181949,
+  "requests_per_second": 25.919043247976923,
+  "test_duration": 31096826850,
+  "timestamp": "2025-09-14T13:28:00.02178341Z",
+  "memory_usage": {
+    "alloc_bytes": 631816,
+    "total_alloc_bytes": 9710328,
+    "sys_bytes": 19119120,
+    "num_gc": 4
+  },
+  "cpu_usage": {
+    "num_goroutine": 2,
+    "num_cpu": 6,
+    "gomaxprocs": 6
+  }
+}

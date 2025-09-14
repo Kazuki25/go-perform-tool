@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>パフォーマンステスト結果</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h1, h2 { color: #333; }
+        .metric { display: inline-block; margin: 10px; padding: 15px; background-color: #f8f9fa; border-radius: 5px; min-width: 200px; }
+        .metric-title { font-weight: bold; color: #666; }
+        .metric-value { font-size: 1.2em; color: #007bff; }
+        .success { color: #28a745; }
+        .warning { color: #ffc107; }
+        .danger { color: #dc3545; }
+        .timestamp { color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 パフォーマンステスト結果</h1>
+        <p class="timestamp">実行日時: 2025-09-14 13:28:00</p>
+        
+        <h2>📊 リクエスト統計</h2>
+        <div class="metric">
+            <div class="metric-title">総リクエスト数</div>
+            <div class="metric-value">806</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">成功リクエスト</div>
+            <div class="metric-value success">801</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">失敗リクエスト</div>
+            <div class="metric-value danger">5</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">成功率</div>
+            <div class="metric-value">99.38%</div>
+        </div>
+        
+        <h2>⚡ パフォーマンス指標</h2>
+        <div class="metric">
+            <div class="metric-title">平均応答時間</div>
+            <div class="metric-value">377.068453ms</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">最小応答時間</div>
+            <div class="metric-value success">62.519012ms</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">最大応答時間</div>
+            <div class="metric-value">3.715181949s</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">RPS (req/s)</div>
+            <div class="metric-value">25.92</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">テスト実行時間</div>
+            <div class="metric-value">31.09682685s</div>
+        </div>
+        
+        <h2>💾 リソース使用量</h2>
+        <div class="metric">
+            <div class="metric-title">メモリ使用量</div>
+            <div class="metric-value">0.60 MB</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">総メモリ割り当て</div>
+            <div class="metric-value">9.26 MB</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">GC実行回数</div>
+            <div class="metric-value">4</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">Goroutine数</div>
+            <div class="metric-value">2</div>
+        </div>
+        <div class="metric">
+            <div class="metric-title">CPU数</div>
+            <div class="metric-value">6</div>
+        </div>
+    </div>
+</body>
+</html>
